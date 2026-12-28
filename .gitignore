@@ -1,0 +1,14 @@
+# Testlaeufe
+test/work/
+
+# Laufzeitdaten (falls im Repo-Verzeichnis betrieben)
+*.nmwtmp
+*.log
+
+# Editor/OS
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Eigene Konfiguration (Beispiele liegen in examples/)
+/nanoMiddleWare.config.psd1
